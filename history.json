@@ -1,24 +1,5 @@
 [
   {
-    "t": "2026-11-02T15:00:00Z",
-    "icePressure": 999.0,
-    "iceTempC": -9.7,
-    "seaPressure": 1009.7,
-    "gradient": -10.8,
-    "iceWind": 23.9,
-    "ventilIndex": null,
-    "coastGate": -5.3,
-    "seaMinLon": -31.8,
-    "seaMinLat": 64.3,
-    "seaCentroidPressure": 1009.8,
-    "seaCentroidLon": -31.724,
-    "seaCentroidLat": 64.282,
-    "icePressureAnomNow": -14.3,
-    "coldSupportNow": 9.7,
-    "dTCoastIceNow": 14.4,
-    "sector": "M2"
-  },
-  {
     "t": "2026-11-02T19:00:00Z",
     "icePressure": 1000.2,
     "iceTempC": -10.7,
@@ -2733,6 +2714,25 @@
     "icePressureAnomNow": -13.6,
     "coldSupportNow": 25.0,
     "dTCoastIceNow": 27.7,
+    "sector": "W1"
+  },
+  {
+    "t": "2026-11-29T00:00:00Z",
+    "icePressure": 1002.3,
+    "iceTempC": -29.0,
+    "seaPressure": 979.3,
+    "gradient": 23.1,
+    "iceWind": 15.1,
+    "ventilIndex": 0.5,
+    "coastGate": 12.7,
+    "seaMinLon": -34.9,
+    "seaMinLat": 62.8,
+    "seaCentroidPressure": 980.0,
+    "seaCentroidLon": -30.829,
+    "seaCentroidLat": 64.655,
+    "icePressureAnomNow": -10.9,
+    "coldSupportNow": 29.0,
+    "dTCoastIceNow": 30.8,
     "sector": "W1"
   }
 ]
